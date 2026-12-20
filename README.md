@@ -2,7 +2,7 @@
 
 **简体中文** · [English](README.en.md)
 
-**ci-workflows** 是免费开源（MIT）的 GitHub Actions reusable workflow 集合，用来给 macOS 应用做 Developer ID 签名、Apple 公证（notarization）并发布到 GitHub Release；可选同步 Homebrew cask，并生成 Sparkle 应用内更新的 appcast。支持原生 Xcode 应用和 Electron 应用，调用方用 `uses: hoobnn/ci-workflows/.github/workflows/macos-release.yml@v1` 引用。流程依次完成 Developer ID 签名、Apple 公证、发布 GitHub Release、同步 Homebrew cask，以及生成 Sparkle 应用内更新的 appcast。目前用于 [fanfan](https://github.com/hoobnn/fanfan)、[LiveTranslateBridge](https://github.com/hoobnn/livetranslate-bridge)、[Keyboard Logo Fix](https://github.com/hoobnn/macos-keyboard-logo-fix) 和 [Plein](https://github.com/hoobnn/plein)（Electron）。
+**ci-workflows** 是免费开源（MIT）的 GitHub Actions reusable workflow 集合，用来给 macOS 应用做 Developer ID 签名、Apple 公证（notarization）并发布到 GitHub Release；可选同步 Homebrew cask，并生成 Sparkle 应用内更新的 appcast。支持原生 Xcode 应用和 Electron 应用，调用方用 `uses: hoobnn/ci-workflows/.github/workflows/macos-release.yml@v1` 引用。流程依次完成 Developer ID 签名、Apple 公证、发布 GitHub Release、同步 Homebrew cask，以及生成 Sparkle 应用内更新的 appcast。目前用于 [fanfan](https://github.com/hoobnn/fanfan)、[Verelay](https://github.com/hoobnn/verelay)、[Keyboard Logo Fix](https://github.com/hoobnn/macos-keyboard-logo-fix) 和 [Plein](https://github.com/hoobnn/plein)（Electron）。
 
 个人账号下跨仓库调用 reusable workflow 时，被调用的仓库必须公开，因此本仓库保持公开。仓库中只包含构建逻辑，凭据均保存在调用方的 secrets 中。
 
