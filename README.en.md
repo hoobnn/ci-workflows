@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · **English**
 
-**ci-workflows** is a free, open-source (MIT) set of reusable GitHub Actions workflows that sign macOS apps with a Developer ID, notarize them with Apple and publish them as a GitHub Release, with an optional Homebrew cask bump and a Sparkle appcast for in-app updates. It handles native Xcode apps and Electron apps, and callers use it as `uses: hoobnn/ci-workflows/.github/workflows/macos-release.yml@v1`. It currently serves [fanfan](https://github.com/hoobnn/fanfan), [LiveTranslateBridge](https://github.com/hoobnn/livetranslate-bridge), [Keyboard Logo Fix](https://github.com/hoobnn/macos-keyboard-logo-fix) and [Plein](https://github.com/hoobnn/plein) (Electron).
+**ci-workflows** is a free, open-source (MIT) set of reusable GitHub Actions workflows that sign macOS apps with a Developer ID, notarize them with Apple and publish them as a GitHub Release, with an optional Homebrew cask bump and a Sparkle appcast for in-app updates. It handles native Xcode apps and Electron apps, and callers use it as `uses: hoobnn/ci-workflows/.github/workflows/macos-release.yml@v1`. It currently serves [FanFan](https://github.com/hoobnn/fanfan), [Verelay](https://github.com/hoobnn/verelay), [Keyboard Logo Fix](https://github.com/hoobnn/macos-keyboard-logo-fix) and [Plein](https://github.com/hoobnn/plein) (Electron).
 
 The repo has to stay public: on a personal account, a reusable workflow can only be called from another repo if it's public. There are no credentials here, only build logic; secrets live in the calling repo.
 
